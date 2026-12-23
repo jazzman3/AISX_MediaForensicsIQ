@@ -1,0 +1,78 @@
+{
+  "audio": {
+    "n": 38,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "average_precision": 0.9999999999999998,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        0,
+        19
+      ]
+    ]
+  },
+  "behavior": {
+    "n": 38,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "average_precision": 0.9999999999999998,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        0,
+        19
+      ]
+    ]
+  },
+  "image": {
+    "n": 38,
+    "precision": 1.0,
+    "recall": 0.9473684210526315,
+    "f1": 0.972972972972973,
+    "auroc": 1.0,
+    "average_precision": 0.9999999999999998,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        1,
+        18
+      ]
+    ]
+  },
+  "video": {
+    "n": 38,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "average_precision": 0.9999999999999998,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        0,
+        19
+      ]
+    ]
+  }
+}

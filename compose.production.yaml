@@ -1,0 +1,74 @@
+# Private staging deployment: terminate TLS at trusted ingress outside this file.
+# Pin image tags to approved digests and scan before deploy.
+x-common: &hardening
+  read_only: true
+  tmpfs: ["/tmp:size=128m,noexec,nosuid,nodev"]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  mem_limit: 1g
+  cpus: "2"
+  pids_limit: 128
+  restart: unless-stopped
+x-config: &config
+  MF_MODE: production
+  MF_DATABASE_URL: ${MF_DATABASE_URL:?set PostgreSQL connection URL}
+  MF_JWT_ISSUER: ${MF_JWT_ISSUER:?set issuer}
+  MF_JWT_AUDIENCE: ${MF_JWT_AUDIENCE:?set API audience}
+  MF_JWKS_FILE: /config/jwks.json
+  MF_VAULT_KEY: ${MF_VAULT_KEY:?set 32-byte base64 vault key}
+  MF_AUDIT_KEY: ${MF_AUDIT_KEY:?set distinct 32-byte base64 audit key}
+  MF_MODEL_MANIFEST_SHA256: ${MF_MODEL_MANIFEST_SHA256:?pin model manifest}
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: forensics
+      POSTGRES_USER: forensics
+      POSTGRES_PASSWORD: ${MF_DB_PASSWORD:?set strong database password}
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    networks: [database]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U forensics -d forensics"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+    restart: unless-stopped
+  api:
+    <<: *hardening
+    build: {context: ., target: production}
+    environment: *config
+    volumes: ["./deploy/jwks.json:/config/jwks.json:ro"]
+    ports: ["127.0.0.1:8000:8000"]
+    networks: [database]
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  worker:
+    <<: *hardening
+    build: {context: ., target: production}
+    command: ["python","-m","app.worker"]
+    environment:
+      <<: *config
+      MF_DECODER_URL: http://decoder:8001
+      MF_DECODER_TOKEN: ${MF_DECODER_TOKEN:?set private service token}
+    volumes: ["./deploy/jwks.json:/config/jwks.json:ro"]
+    networks: [database,decode]
+    depends_on:
+      api: {condition: service_healthy}
+      decoder: {condition: service_started}
+  decoder:
+    <<: *hardening
+    build: {context: ., target: decoder}
+    environment:
+      MF_DECODER_TOKEN: ${MF_DECODER_TOKEN:?set private service token}
+      MF_ENABLE_C2PA: "0"
+    networks: [decode]
+networks:
+  database: {internal: true}
+  decode: {internal: true}
+volumes:
+  pgdata:

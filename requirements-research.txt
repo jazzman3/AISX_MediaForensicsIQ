@@ -1,0 +1,5 @@
+# Optional research backends; not installed in the reference validation environment.
+-r requirements.txt
+torch>=2.5,<3
+mlflow>=2.18,<4
+safetensors>=0.4,<1

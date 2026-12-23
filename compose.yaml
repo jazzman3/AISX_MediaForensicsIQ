@@ -1,0 +1,21 @@
+# Local workstation demo (no production data). Generate keys/tokens before starting.
+services:
+  app:
+    build: {context: ., target: production}
+    environment:
+      MF_MODE: demo
+      MF_ANALYST_TOKEN: ${MF_ANALYST_TOKEN:?set analyst token}
+      MF_REVIEWER_TOKEN: ${MF_REVIEWER_TOKEN:?set reviewer token}
+      MF_VAULT_KEY: ${MF_VAULT_KEY:?set vault key}
+      MF_AUDIT_KEY: ${MF_AUDIT_KEY:?set audit key}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["cases:/data"]
+    read_only: true
+    tmpfs: ["/tmp:size=128m,noexec,nosuid,nodev"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    cpus: "2"
+    pids_limit: 128
+volumes:
+  cases:

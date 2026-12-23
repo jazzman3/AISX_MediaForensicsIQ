@@ -1,0 +1,11 @@
+# Exact versions used for the verified local run (Python 3.12).
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+Pillow==13.0.0
+cryptography==50.0.0
+PyJWT==2.13.0
+httpx==0.28.1

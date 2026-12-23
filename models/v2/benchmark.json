@@ -1,0 +1,2948 @@
+{
+  "backend": "sklearn",
+  "dataset_feature_sha256": "6281dfe58417d8e04855fecac8c231e295ba1d0dc67df11f5ecb4a1dbf6dcf2a",
+  "domain": "procedural-fixtures-v2",
+  "features_sha256": "43247309fc53dc3f01370de3b6603e7bb6e3f26359e10c4f0ecaa4cc034c9ae9",
+  "limitations": "No field validation. Calibration and thresholds only for the provided data distribution; not a probability of fraud.",
+  "models": {
+    "audio": {
+      "logistic_baseline": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 2.2170400324562958e-05,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            2,
+            29
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 0.9666666666666667,
+        "false_positive_rate": 0.0,
+        "n": 62,
+        "precision": 1.0,
+        "recall": 0.9354838709677419
+      },
+      "model_sha256": "c9f56fe00997b245ec4d7a8677922375ee91c9df1c796398447423e23257c59c",
+      "split_counts": {
+        "calibration": {
+          "group_ids": [
+            "procedural-source-0004",
+            "procedural-source-0011",
+            "procedural-source-0027",
+            "procedural-source-0030",
+            "procedural-source-0042",
+            "procedural-source-0056",
+            "procedural-source-0064",
+            "procedural-source-0072",
+            "procedural-source-0084",
+            "procedural-source-0098",
+            "procedural-source-0104",
+            "procedural-source-0111",
+            "procedural-source-0128",
+            "procedural-source-0138",
+            "procedural-source-0146"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "test": {
+          "group_ids": [
+            "procedural-source-0002",
+            "procedural-source-0008",
+            "procedural-source-0010",
+            "procedural-source-0017",
+            "procedural-source-0021",
+            "procedural-source-0022",
+            "procedural-source-0024",
+            "procedural-source-0025",
+            "procedural-source-0032",
+            "procedural-source-0047",
+            "procedural-source-0048",
+            "procedural-source-0051",
+            "procedural-source-0057",
+            "procedural-source-0059",
+            "procedural-source-0062",
+            "procedural-source-0067",
+            "procedural-source-0070",
+            "procedural-source-0074",
+            "procedural-source-0077",
+            "procedural-source-0088",
+            "procedural-source-0091",
+            "procedural-source-0099",
+            "procedural-source-0100",
+            "procedural-source-0103",
+            "procedural-source-0120",
+            "procedural-source-0121",
+            "procedural-source-0133",
+            "procedural-source-0142",
+            "procedural-source-0143",
+            "procedural-source-0148",
+            "procedural-source-0151"
+          ],
+          "groups": 31,
+          "samples": 62
+        },
+        "threshold": {
+          "group_ids": [
+            "procedural-source-0007",
+            "procedural-source-0009",
+            "procedural-source-0013",
+            "procedural-source-0023",
+            "procedural-source-0041",
+            "procedural-source-0046",
+            "procedural-source-0065",
+            "procedural-source-0068",
+            "procedural-source-0106",
+            "procedural-source-0123",
+            "procedural-source-0126",
+            "procedural-source-0127",
+            "procedural-source-0136",
+            "procedural-source-0150",
+            "procedural-source-0152"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "train": {
+          "group_ids": [
+            "procedural-source-0000",
+            "procedural-source-0001",
+            "procedural-source-0003",
+            "procedural-source-0005",
+            "procedural-source-0006",
+            "procedural-source-0012",
+            "procedural-source-0014",
+            "procedural-source-0015",
+            "procedural-source-0016",
+            "procedural-source-0018",
+            "procedural-source-0019",
+            "procedural-source-0020",
+            "procedural-source-0026",
+            "procedural-source-0028",
+            "procedural-source-0029",
+            "procedural-source-0031",
+            "procedural-source-0033",
+            "procedural-source-0034",
+            "procedural-source-0035",
+            "procedural-source-0036",
+            "procedural-source-0037",
+            "procedural-source-0038",
+            "procedural-source-0039",
+            "procedural-source-0040",
+            "procedural-source-0043",
+            "procedural-source-0044",
+            "procedural-source-0045",
+            "procedural-source-0049",
+            "procedural-source-0050",
+            "procedural-source-0052",
+            "procedural-source-0053",
+            "procedural-source-0054",
+            "procedural-source-0055",
+            "procedural-source-0058",
+            "procedural-source-0060",
+            "procedural-source-0061",
+            "procedural-source-0063",
+            "procedural-source-0066",
+            "procedural-source-0069",
+            "procedural-source-0071",
+            "procedural-source-0073",
+            "procedural-source-0075",
+            "procedural-source-0076",
+            "procedural-source-0078",
+            "procedural-source-0079",
+            "procedural-source-0080",
+            "procedural-source-0081",
+            "procedural-source-0082",
+            "procedural-source-0083",
+            "procedural-source-0085",
+            "procedural-source-0086",
+            "procedural-source-0087",
+            "procedural-source-0089",
+            "procedural-source-0090",
+            "procedural-source-0092",
+            "procedural-source-0093",
+            "procedural-source-0094",
+            "procedural-source-0095",
+            "procedural-source-0096",
+            "procedural-source-0097",
+            "procedural-source-0101",
+            "procedural-source-0102",
+            "procedural-source-0105",
+            "procedural-source-0107",
+            "procedural-source-0108",
+            "procedural-source-0109",
+            "procedural-source-0110",
+            "procedural-source-0112",
+            "procedural-source-0113",
+            "procedural-source-0114",
+            "procedural-source-0115",
+            "procedural-source-0116",
+            "procedural-source-0117",
+            "procedural-source-0118",
+            "procedural-source-0119",
+            "procedural-source-0122",
+            "procedural-source-0124",
+            "procedural-source-0125",
+            "procedural-source-0129",
+            "procedural-source-0130",
+            "procedural-source-0131",
+            "procedural-source-0132",
+            "procedural-source-0134",
+            "procedural-source-0135",
+            "procedural-source-0137",
+            "procedural-source-0139",
+            "procedural-source-0140",
+            "procedural-source-0141",
+            "procedural-source-0144",
+            "procedural-source-0145",
+            "procedural-source-0147",
+            "procedural-source-0149",
+            "procedural-source-0153",
+            "procedural-source-0154",
+            "procedural-source-0155",
+            "procedural-source-0156",
+            "procedural-source-0157",
+            "procedural-source-0158",
+            "procedural-source-0159"
+          ],
+          "groups": 99,
+          "samples": 198
+        }
+      },
+      "test": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 4.71932806855382e-06,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            2,
+            29
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 0.9666666666666667,
+        "false_positive_rate": 0.0,
+        "group_bootstrap_auc_95_ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "n": 62,
+        "precision": 1.0,
+        "recall": 0.9354838709677419
+      },
+      "test_predictions": [
+        {
+          "baseline": 0.002950586943967259,
+          "group": "procedural-source-0002",
+          "label": 0,
+          "raw": 1.563994323408288e-05,
+          "sample": "procedural-source-0002:audio:0",
+          "score": 0.0012039904003098194
+        },
+        {
+          "baseline": 0.9923050860085725,
+          "group": "procedural-source-0002",
+          "label": 1,
+          "raw": 0.9999246842342807,
+          "sample": "procedural-source-0002:audio:1",
+          "score": 0.9968770132901322
+        },
+        {
+          "baseline": 0.003449497078452882,
+          "group": "procedural-source-0008",
+          "label": 0,
+          "raw": 2.6691646410917814e-05,
+          "sample": "procedural-source-0008:audio:0",
+          "score": 0.0016650053743124725
+        },
+        {
+          "baseline": 0.9953885819350944,
+          "group": "procedural-source-0008",
+          "label": 1,
+          "raw": 0.9999673286598133,
+          "sample": "procedural-source-0008:audio:1",
+          "score": 0.9981172107180758
+        },
+        {
+          "baseline": 0.004778770896976676,
+          "group": "procedural-source-0010",
+          "label": 0,
+          "raw": 4.7116860915703284e-05,
+          "sample": "procedural-source-0010:audio:0",
+          "score": 0.002349727433310718
+        },
+        {
+          "baseline": 0.9968268181702502,
+          "group": "procedural-source-0010",
+          "label": 1,
+          "raw": 0.9999813368257441,
+          "sample": "procedural-source-0010:audio:1",
+          "score": 0.9986592811326089
+        },
+        {
+          "baseline": 0.002964851767342401,
+          "group": "procedural-source-0017",
+          "label": 0,
+          "raw": 1.8047974346051803e-05,
+          "sample": "procedural-source-0017:audio:0",
+          "score": 0.0013132554292877748
+        },
+        {
+          "baseline": 0.9907339433165473,
+          "group": "procedural-source-0017",
+          "label": 1,
+          "raw": 0.9998961793921638,
+          "sample": "procedural-source-0017:audio:1",
+          "score": 0.9962072965806631
+        },
+        {
+          "baseline": 0.006403850845847728,
+          "group": "procedural-source-0021",
+          "label": 0,
+          "raw": 0.00010568255538547899,
+          "sample": "procedural-source-0021:audio:0",
+          "score": 0.003832318526915304
+        },
+        {
+          "baseline": 0.9979729868578356,
+          "group": "procedural-source-0021",
+          "label": 1,
+          "raw": 0.9999908270302053,
+          "sample": "procedural-source-0021:audio:1",
+          "score": 0.9991286615960299
+        },
+        {
+          "baseline": 0.003648757845072424,
+          "group": "procedural-source-0022",
+          "label": 0,
+          "raw": 1.8820785933589072e-05,
+          "sample": "procedural-source-0022:audio:0",
+          "score": 0.0013470822069679123
+        },
+        {
+          "baseline": 0.9940856333456424,
+          "group": "procedural-source-0022",
+          "label": 1,
+          "raw": 0.9999508828743866,
+          "sample": "procedural-source-0022:audio:1",
+          "score": 0.9975894436946512
+        },
+        {
+          "baseline": 0.003647348458643948,
+          "group": "procedural-source-0024",
+          "label": 0,
+          "raw": 2.874554258806947e-05,
+          "sample": "procedural-source-0024:audio:0",
+          "score": 0.0017415525523321565
+        },
+        {
+          "baseline": 0.9954986976240326,
+          "group": "procedural-source-0024",
+          "label": 1,
+          "raw": 0.9999687795512325,
+          "sample": "procedural-source-0024:audio:1",
+          "score": 0.9981683524301715
+        },
+        {
+          "baseline": 0.003536102004029251,
+          "group": "procedural-source-0025",
+          "label": 0,
+          "raw": 2.5707165268370874e-05,
+          "sample": "procedural-source-0025:audio:0",
+          "score": 0.0016274926787936432
+        },
+        {
+          "baseline": 0.9926198520606554,
+          "group": "procedural-source-0025",
+          "label": 1,
+          "raw": 0.9999250515063675,
+          "sample": "procedural-source-0025:audio:1",
+          "score": 0.9968862433703181
+        },
+        {
+          "baseline": 0.006898599423591689,
+          "group": "procedural-source-0032",
+          "label": 0,
+          "raw": 9.44564440849878e-05,
+          "sample": "procedural-source-0032:audio:0",
+          "score": 0.003580526769568707
+        },
+        {
+          "baseline": 0.9974377298246214,
+          "group": "procedural-source-0032",
+          "label": 1,
+          "raw": 0.9999861759223834,
+          "sample": "procedural-source-0032:audio:1",
+          "score": 0.9988824527637448
+        },
+        {
+          "baseline": 0.004501688507054483,
+          "group": "procedural-source-0047",
+          "label": 0,
+          "raw": 4.577432812721596e-05,
+          "sample": "procedural-source-0047:audio:0",
+          "score": 0.002308925952977139
+        },
+        {
+          "baseline": 0.9975405089001955,
+          "group": "procedural-source-0047",
+          "label": 1,
+          "raw": 0.9999879104909013,
+          "sample": "procedural-source-0047:audio:1",
+          "score": 0.9989697587053846
+        },
+        {
+          "baseline": 0.005090783067227099,
+          "group": "procedural-source-0048",
+          "label": 0,
+          "raw": 6.051159726881305e-05,
+          "sample": "procedural-source-0048:audio:0",
+          "score": 0.0027343212069760956
+        },
+        {
+          "baseline": 0.9962439833780046,
+          "group": "procedural-source-0048",
+          "label": 1,
+          "raw": 0.9999737196806646,
+          "sample": "procedural-source-0048:audio:1",
+          "score": 0.9983499969894284
+        },
+        {
+          "baseline": 0.0041141313127356196,
+          "group": "procedural-source-0051",
+          "label": 0,
+          "raw": 3.9293722157953437e-05,
+          "sample": "procedural-source-0051:audio:0",
+          "score": 0.0021048955984130186
+        },
+        {
+          "baseline": 0.9960652253142281,
+          "group": "procedural-source-0051",
+          "label": 1,
+          "raw": 0.9999741296012388,
+          "sample": "procedural-source-0051:audio:1",
+          "score": 0.9983656511905816
+        },
+        {
+          "baseline": 0.004525999338868305,
+          "group": "procedural-source-0057",
+          "label": 0,
+          "raw": 4.632606136539332e-05,
+          "sample": "procedural-source-0057:audio:0",
+          "score": 0.0023257504238545935
+        },
+        {
+          "baseline": 0.9966855734763529,
+          "group": "procedural-source-0057",
+          "label": 1,
+          "raw": 0.999978986375277,
+          "sample": "procedural-source-0057:audio:1",
+          "score": 0.9985592695665647
+        },
+        {
+          "baseline": 0.004086228394137404,
+          "group": "procedural-source-0059",
+          "label": 0,
+          "raw": 3.5868413444289055e-05,
+          "sample": "procedural-source-0059:audio:0",
+          "score": 0.001991687530584037
+        },
+        {
+          "baseline": 0.9950363407728341,
+          "group": "procedural-source-0059",
+          "label": 1,
+          "raw": 0.9999598685258548,
+          "sample": "procedural-source-0059:audio:1",
+          "score": 0.9978672387687062
+        },
+        {
+          "baseline": 0.003596125281770903,
+          "group": "procedural-source-0062",
+          "label": 0,
+          "raw": 2.8657535760000275e-05,
+          "sample": "procedural-source-0062:audio:0",
+          "score": 0.0017383178134255032
+        },
+        {
+          "baseline": 0.9951007838324137,
+          "group": "procedural-source-0062",
+          "label": 1,
+          "raw": 0.9999640272132171,
+          "sample": "procedural-source-0062:audio:1",
+          "score": 0.9980040718903972
+        },
+        {
+          "baseline": 0.004096575342798407,
+          "group": "procedural-source-0067",
+          "label": 0,
+          "raw": 3.755813578241494e-05,
+          "sample": "procedural-source-0067:audio:0",
+          "score": 0.002048043467861631
+        },
+        {
+          "baseline": 0.9948247275910992,
+          "group": "procedural-source-0067",
+          "label": 1,
+          "raw": 0.9999543233142781,
+          "sample": "procedural-source-0067:audio:1",
+          "score": 0.9976932169910124
+        },
+        {
+          "baseline": 0.0026403066924640347,
+          "group": "procedural-source-0070",
+          "label": 0,
+          "raw": 1.047694513555762e-05,
+          "sample": "procedural-source-0070:audio:0",
+          "score": 0.0009441815662594011
+        },
+        {
+          "baseline": 0.9909269875255899,
+          "group": "procedural-source-0070",
+          "label": 1,
+          "raw": 0.9999008317255599,
+          "sample": "procedural-source-0070:audio:1",
+          "score": 0.9963110728751449
+        },
+        {
+          "baseline": 0.0037552773204380377,
+          "group": "procedural-source-0074",
+          "label": 0,
+          "raw": 2.6972403546757332e-05,
+          "sample": "procedural-source-0074:audio:0",
+          "score": 0.0016756027821605629
+        },
+        {
+          "baseline": 0.9955143726552802,
+          "group": "procedural-source-0074",
+          "label": 1,
+          "raw": 0.9999686977967954,
+          "sample": "procedural-source-0074:audio:1",
+          "score": 0.9981654460945159
+        },
+        {
+          "baseline": 0.0045037691836418365,
+          "group": "procedural-source-0077",
+          "label": 0,
+          "raw": 4.8417378037430143e-05,
+          "sample": "procedural-source-0077:audio:0",
+          "score": 0.002388815846812802
+        },
+        {
+          "baseline": 0.9966556881371245,
+          "group": "procedural-source-0077",
+          "label": 1,
+          "raw": 0.9999799673108166,
+          "sample": "procedural-source-0077:audio:1",
+          "score": 0.9986004424533705
+        },
+        {
+          "baseline": 0.00565920261155589,
+          "group": "procedural-source-0088",
+          "label": 0,
+          "raw": 7.980885344155298e-05,
+          "sample": "procedural-source-0088:audio:0",
+          "score": 0.003233316536009131
+        },
+        {
+          "baseline": 0.9982129510512086,
+          "group": "procedural-source-0088",
+          "label": 1,
+          "raw": 0.9999928928046081,
+          "sample": "procedural-source-0088:audio:1",
+          "score": 0.9992536557086815
+        },
+        {
+          "baseline": 0.003091583380602462,
+          "group": "procedural-source-0091",
+          "label": 0,
+          "raw": 1.783463030267141e-05,
+          "sample": "procedural-source-0091:audio:0",
+          "score": 0.0013038171397386539
+        },
+        {
+          "baseline": 0.9928469814965195,
+          "group": "procedural-source-0091",
+          "label": 1,
+          "raw": 0.9999283390673952,
+          "sample": "procedural-source-0091:audio:1",
+          "score": 0.9969696785222264
+        },
+        {
+          "baseline": 0.006084734405369111,
+          "group": "procedural-source-0099",
+          "label": 0,
+          "raw": 9.368612538989937e-05,
+          "sample": "procedural-source-0099:audio:0",
+          "score": 0.0035628251713579707
+        },
+        {
+          "baseline": 0.9983603384379852,
+          "group": "procedural-source-0099",
+          "label": 1,
+          "raw": 0.9999937241767031,
+          "sample": "procedural-source-0099:audio:1",
+          "score": 0.9993079316537031
+        },
+        {
+          "baseline": 0.0033341548333409373,
+          "group": "procedural-source-0100",
+          "label": 0,
+          "raw": 1.7406049095793416e-05,
+          "sample": "procedural-source-0100:audio:0",
+          "score": 0.001284721210543605
+        },
+        {
+          "baseline": 0.9944166870323595,
+          "group": "procedural-source-0100",
+          "label": 1,
+          "raw": 0.9999556768852642,
+          "sample": "procedural-source-0100:audio:1",
+          "score": 0.9977348867359241
+        },
+        {
+          "baseline": 0.0027752914898845453,
+          "group": "procedural-source-0103",
+          "label": 0,
+          "raw": 1.3402176776183935e-05,
+          "sample": "procedural-source-0103:audio:0",
+          "score": 0.0010963279786664352
+        },
+        {
+          "baseline": 0.9940074060103715,
+          "group": "procedural-source-0103",
+          "label": 1,
+          "raw": 0.9999501622738759,
+          "sample": "procedural-source-0103:audio:1",
+          "score": 0.9975680769973844
+        },
+        {
+          "baseline": 0.0036213998703003595,
+          "group": "procedural-source-0120",
+          "label": 0,
+          "raw": 2.169780632034833e-05,
+          "sample": "procedural-source-0120:audio:0",
+          "score": 0.0014684627850055495
+        },
+        {
+          "baseline": 0.9930933859174264,
+          "group": "procedural-source-0120",
+          "label": 1,
+          "raw": 0.9999280835384252,
+          "sample": "procedural-source-0120:audio:1",
+          "score": 0.9969631398182833
+        },
+        {
+          "baseline": 0.004206870574538838,
+          "group": "procedural-source-0121",
+          "label": 0,
+          "raw": 4.1365397522918806e-05,
+          "sample": "procedural-source-0121:audio:0",
+          "score": 0.002171473551477347
+        },
+        {
+          "baseline": 0.996341657777276,
+          "group": "procedural-source-0121",
+          "label": 1,
+          "raw": 0.9999773877714927,
+          "sample": "procedural-source-0121:audio:1",
+          "score": 0.9984937602036861
+        },
+        {
+          "baseline": 0.00610740081052673,
+          "group": "procedural-source-0133",
+          "label": 0,
+          "raw": 9.52148836278882e-05,
+          "sample": "procedural-source-0133:audio:0",
+          "score": 0.0035978995051403756
+        },
+        {
+          "baseline": 0.997948857988768,
+          "group": "procedural-source-0133",
+          "label": 1,
+          "raw": 0.9999908914522805,
+          "sample": "procedural-source-0133:audio:1",
+          "score": 0.9991323801796445
+        },
+        {
+          "baseline": 0.004833675529540135,
+          "group": "procedural-source-0142",
+          "label": 0,
+          "raw": 5.34868787821894e-05,
+          "sample": "procedural-source-0142:audio:0",
+          "score": 0.002537375577398977
+        },
+        {
+          "baseline": 0.9977818349694744,
+          "group": "procedural-source-0142",
+          "label": 1,
+          "raw": 0.9999893964852117,
+          "sample": "procedural-source-0142:audio:1",
+          "score": 0.9990485654548399
+        },
+        {
+          "baseline": 0.004756620544391805,
+          "group": "procedural-source-0143",
+          "label": 0,
+          "raw": 5.56462150618031e-05,
+          "sample": "procedural-source-0143:audio:0",
+          "score": 0.0025989496366520563
+        },
+        {
+          "baseline": 0.9973845043652193,
+          "group": "procedural-source-0143",
+          "label": 1,
+          "raw": 0.9999869139761416,
+          "sample": "procedural-source-0143:audio:1",
+          "score": 0.998919040548054
+        },
+        {
+          "baseline": 0.005622719930445413,
+          "group": "procedural-source-0148",
+          "label": 0,
+          "raw": 5.515647260006423e-05,
+          "sample": "procedural-source-0148:audio:0",
+          "score": 0.0025850686196121912
+        },
+        {
+          "baseline": 0.9969567289944089,
+          "group": "procedural-source-0148",
+          "label": 1,
+          "raw": 0.9999824999571784,
+          "sample": "procedural-source-0148:audio:1",
+          "score": 0.9987106034504072
+        },
+        {
+          "baseline": 0.0046145644394073706,
+          "group": "procedural-source-0151",
+          "label": 0,
+          "raw": 3.479139182717847e-05,
+          "sample": "procedural-source-0151:audio:0",
+          "score": 0.001955218342628311
+        },
+        {
+          "baseline": 0.9960119034102798,
+          "group": "procedural-source-0151",
+          "label": 1,
+          "raw": 0.9999733756222923,
+          "sample": "procedural-source-0151:audio:1",
+          "score": 0.9983369321955297
+        }
+      ],
+      "threshold": 0.9964911476553625
+    },
+    "behavior": {
+      "logistic_baseline": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 0.002378686021939966,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 0.9491525423728814,
+        "false_positive_rate": 0.0,
+        "n": 62,
+        "precision": 1.0,
+        "recall": 0.9032258064516129
+      },
+      "model_sha256": "a40bd0d5623749627d789d1d6210f3fbcc2d58b4e6de1f61cc60fce37738882a",
+      "split_counts": {
+        "calibration": {
+          "group_ids": [
+            "procedural-source-0004",
+            "procedural-source-0011",
+            "procedural-source-0027",
+            "procedural-source-0030",
+            "procedural-source-0042",
+            "procedural-source-0056",
+            "procedural-source-0064",
+            "procedural-source-0072",
+            "procedural-source-0084",
+            "procedural-source-0098",
+            "procedural-source-0104",
+            "procedural-source-0111",
+            "procedural-source-0128",
+            "procedural-source-0138",
+            "procedural-source-0146"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "test": {
+          "group_ids": [
+            "procedural-source-0002",
+            "procedural-source-0008",
+            "procedural-source-0010",
+            "procedural-source-0017",
+            "procedural-source-0021",
+            "procedural-source-0022",
+            "procedural-source-0024",
+            "procedural-source-0025",
+            "procedural-source-0032",
+            "procedural-source-0047",
+            "procedural-source-0048",
+            "procedural-source-0051",
+            "procedural-source-0057",
+            "procedural-source-0059",
+            "procedural-source-0062",
+            "procedural-source-0067",
+            "procedural-source-0070",
+            "procedural-source-0074",
+            "procedural-source-0077",
+            "procedural-source-0088",
+            "procedural-source-0091",
+            "procedural-source-0099",
+            "procedural-source-0100",
+            "procedural-source-0103",
+            "procedural-source-0120",
+            "procedural-source-0121",
+            "procedural-source-0133",
+            "procedural-source-0142",
+            "procedural-source-0143",
+            "procedural-source-0148",
+            "procedural-source-0151"
+          ],
+          "groups": 31,
+          "samples": 62
+        },
+        "threshold": {
+          "group_ids": [
+            "procedural-source-0007",
+            "procedural-source-0009",
+            "procedural-source-0013",
+            "procedural-source-0023",
+            "procedural-source-0041",
+            "procedural-source-0046",
+            "procedural-source-0065",
+            "procedural-source-0068",
+            "procedural-source-0106",
+            "procedural-source-0123",
+            "procedural-source-0126",
+            "procedural-source-0127",
+            "procedural-source-0136",
+            "procedural-source-0150",
+            "procedural-source-0152"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "train": {
+          "group_ids": [
+            "procedural-source-0000",
+            "procedural-source-0001",
+            "procedural-source-0003",
+            "procedural-source-0005",
+            "procedural-source-0006",
+            "procedural-source-0012",
+            "procedural-source-0014",
+            "procedural-source-0015",
+            "procedural-source-0016",
+            "procedural-source-0018",
+            "procedural-source-0019",
+            "procedural-source-0020",
+            "procedural-source-0026",
+            "procedural-source-0028",
+            "procedural-source-0029",
+            "procedural-source-0031",
+            "procedural-source-0033",
+            "procedural-source-0034",
+            "procedural-source-0035",
+            "procedural-source-0036",
+            "procedural-source-0037",
+            "procedural-source-0038",
+            "procedural-source-0039",
+            "procedural-source-0040",
+            "procedural-source-0043",
+            "procedural-source-0044",
+            "procedural-source-0045",
+            "procedural-source-0049",
+            "procedural-source-0050",
+            "procedural-source-0052",
+            "procedural-source-0053",
+            "procedural-source-0054",
+            "procedural-source-0055",
+            "procedural-source-0058",
+            "procedural-source-0060",
+            "procedural-source-0061",
+            "procedural-source-0063",
+            "procedural-source-0066",
+            "procedural-source-0069",
+            "procedural-source-0071",
+            "procedural-source-0073",
+            "procedural-source-0075",
+            "procedural-source-0076",
+            "procedural-source-0078",
+            "procedural-source-0079",
+            "procedural-source-0080",
+            "procedural-source-0081",
+            "procedural-source-0082",
+            "procedural-source-0083",
+            "procedural-source-0085",
+            "procedural-source-0086",
+            "procedural-source-0087",
+            "procedural-source-0089",
+            "procedural-source-0090",
+            "procedural-source-0092",
+            "procedural-source-0093",
+            "procedural-source-0094",
+            "procedural-source-0095",
+            "procedural-source-0096",
+            "procedural-source-0097",
+            "procedural-source-0101",
+            "procedural-source-0102",
+            "procedural-source-0105",
+            "procedural-source-0107",
+            "procedural-source-0108",
+            "procedural-source-0109",
+            "procedural-source-0110",
+            "procedural-source-0112",
+            "procedural-source-0113",
+            "procedural-source-0114",
+            "procedural-source-0115",
+            "procedural-source-0116",
+            "procedural-source-0117",
+            "procedural-source-0118",
+            "procedural-source-0119",
+            "procedural-source-0122",
+            "procedural-source-0124",
+            "procedural-source-0125",
+            "procedural-source-0129",
+            "procedural-source-0130",
+            "procedural-source-0131",
+            "procedural-source-0132",
+            "procedural-source-0134",
+            "procedural-source-0135",
+            "procedural-source-0137",
+            "procedural-source-0139",
+            "procedural-source-0140",
+            "procedural-source-0141",
+            "procedural-source-0144",
+            "procedural-source-0145",
+            "procedural-source-0147",
+            "procedural-source-0149",
+            "procedural-source-0153",
+            "procedural-source-0154",
+            "procedural-source-0155",
+            "procedural-source-0156",
+            "procedural-source-0157",
+            "procedural-source-0158",
+            "procedural-source-0159"
+          ],
+          "groups": 99,
+          "samples": 198
+        }
+      },
+      "test": {
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 2.5623053387558617e-05,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            2,
+            29
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 0.9666666666666667,
+        "false_positive_rate": 0.0,
+        "group_bootstrap_auc_95_ci": [
+          1.0,
+          1.0
+        ],
+        "n": 62,
+        "precision": 1.0,
+        "recall": 0.9354838709677419
+      },
+      "test_predictions": [
+        {
+          "baseline": 0.22802279144643506,
+          "group": "procedural-source-0002",
+          "label": 0,
+          "raw": 0.0003813308915763119,
+          "sample": "procedural-source-0002:behavior:0",
+          "score": 0.02408356849903921
+        },
+        {
+          "baseline": 0.9998843312940827,
+          "group": "procedural-source-0002",
+          "label": 1,
+          "raw": 0.9999999999999998,
+          "sample": "procedural-source-0002:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.01047727000189446,
+          "group": "procedural-source-0008",
+          "label": 0,
+          "raw": 2.120500868731989e-09,
+          "sample": "procedural-source-0008:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9978930690764877,
+          "group": "procedural-source-0008",
+          "label": 1,
+          "raw": 0.9999999999979181,
+          "sample": "procedural-source-0008:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.002557474258853496,
+          "group": "procedural-source-0010",
+          "label": 0,
+          "raw": 8.697366341220085e-11,
+          "sample": "procedural-source-0010:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9852543116571917,
+          "group": "procedural-source-0010",
+          "label": 1,
+          "raw": 0.9999999981430499,
+          "sample": "procedural-source-0010:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.016858924539227094,
+          "group": "procedural-source-0017",
+          "label": 0,
+          "raw": 1.2681398752994045e-08,
+          "sample": "procedural-source-0017:behavior:0",
+          "score": 0.00030783217311382147
+        },
+        {
+          "baseline": 0.9739369809685852,
+          "group": "procedural-source-0017",
+          "label": 1,
+          "raw": 0.9999999931610113,
+          "sample": "procedural-source-0017:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0036987945898160606,
+          "group": "procedural-source-0021",
+          "label": 0,
+          "raw": 1.7592110029245453e-10,
+          "sample": "procedural-source-0021:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9987468330822595,
+          "group": "procedural-source-0021",
+          "label": 1,
+          "raw": 0.9999999999992404,
+          "sample": "procedural-source-0021:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.01941379127380885,
+          "group": "procedural-source-0022",
+          "label": 0,
+          "raw": 1.1228802340123683e-08,
+          "sample": "procedural-source-0022:behavior:0",
+          "score": 0.0002923206792915411
+        },
+        {
+          "baseline": 0.9914041999257059,
+          "group": "procedural-source-0022",
+          "label": 1,
+          "raw": 0.999999999369944,
+          "sample": "procedural-source-0022:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.00709241139397334,
+          "group": "procedural-source-0024",
+          "label": 0,
+          "raw": 2.1057755739277688e-09,
+          "sample": "procedural-source-0024:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9996427598497498,
+          "group": "procedural-source-0024",
+          "label": 1,
+          "raw": 0.9999999999999676,
+          "sample": "procedural-source-0024:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.013376009680134275,
+          "group": "procedural-source-0025",
+          "label": 0,
+          "raw": 8.523788040534501e-09,
+          "sample": "procedural-source-0025:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9810798201549438,
+          "group": "procedural-source-0025",
+          "label": 1,
+          "raw": 0.9999999058740332,
+          "sample": "procedural-source-0025:behavior:1",
+          "score": 0.9985322742182858
+        },
+        {
+          "baseline": 0.0007000286315399311,
+          "group": "procedural-source-0032",
+          "label": 0,
+          "raw": 1.4876555017331425e-12,
+          "sample": "procedural-source-0032:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9899523041883477,
+          "group": "procedural-source-0032",
+          "label": 1,
+          "raw": 0.9999999835378865,
+          "sample": "procedural-source-0032:behavior:1",
+          "score": 0.9993000612568812
+        },
+        {
+          "baseline": 0.0011201217146662129,
+          "group": "procedural-source-0047",
+          "label": 0,
+          "raw": 4.134593424012589e-12,
+          "sample": "procedural-source-0047:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9999985450202173,
+          "group": "procedural-source-0047",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0047:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0026323360001982423,
+          "group": "procedural-source-0048",
+          "label": 0,
+          "raw": 5.6567638996735854e-11,
+          "sample": "procedural-source-0048:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.998699993247317,
+          "group": "procedural-source-0048",
+          "label": 1,
+          "raw": 0.9999999999985099,
+          "sample": "procedural-source-0048:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.00047198310478996223,
+          "group": "procedural-source-0051",
+          "label": 0,
+          "raw": 4.732194483842286e-13,
+          "sample": "procedural-source-0051:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9345972296099536,
+          "group": "procedural-source-0051",
+          "label": 1,
+          "raw": 0.9999994833982924,
+          "sample": "procedural-source-0051:behavior:1",
+          "score": 0.9969777575075172
+        },
+        {
+          "baseline": 0.006850028463673378,
+          "group": "procedural-source-0057",
+          "label": 0,
+          "raw": 9.127715359759532e-10,
+          "sample": "procedural-source-0057:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9999224320100493,
+          "group": "procedural-source-0057",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0057:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.04853860044415944,
+          "group": "procedural-source-0059",
+          "label": 0,
+          "raw": 1.934611671011627e-07,
+          "sample": "procedural-source-0059:behavior:0",
+          "score": 0.0009797885449601927
+        },
+        {
+          "baseline": 0.9746776007562664,
+          "group": "procedural-source-0059",
+          "label": 1,
+          "raw": 0.9999999315655441,
+          "sample": "procedural-source-0059:behavior:1",
+          "score": 0.9987180444274293
+        },
+        {
+          "baseline": 0.0014745742755155047,
+          "group": "procedural-source-0062",
+          "label": 0,
+          "raw": 2.560785195292991e-11,
+          "sample": "procedural-source-0062:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.999840313103873,
+          "group": "procedural-source-0062",
+          "label": 1,
+          "raw": 0.9999999999999993,
+          "sample": "procedural-source-0062:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.02842005780679528,
+          "group": "procedural-source-0067",
+          "label": 0,
+          "raw": 4.871692309403573e-08,
+          "sample": "procedural-source-0067:behavior:0",
+          "score": 0.0005453869761130195
+        },
+        {
+          "baseline": 0.9999239519076135,
+          "group": "procedural-source-0067",
+          "label": 1,
+          "raw": 0.9999999999999998,
+          "sample": "procedural-source-0067:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0011487228909727943,
+          "group": "procedural-source-0070",
+          "label": 0,
+          "raw": 1.0340409703428679e-11,
+          "sample": "procedural-source-0070:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.998455062405565,
+          "group": "procedural-source-0070",
+          "label": 1,
+          "raw": 0.9999999999969931,
+          "sample": "procedural-source-0070:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.1791864721847046,
+          "group": "procedural-source-0074",
+          "label": 0,
+          "raw": 7.298202143772879e-05,
+          "sample": "procedural-source-0074:behavior:0",
+          "score": 0.012069728861627781
+        },
+        {
+          "baseline": 0.999301586279006,
+          "group": "procedural-source-0074",
+          "label": 1,
+          "raw": 0.9999999999997895,
+          "sample": "procedural-source-0074:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.08387010597589961,
+          "group": "procedural-source-0077",
+          "label": 0,
+          "raw": 7.68799688280416e-07,
+          "sample": "procedural-source-0077:behavior:0",
+          "score": 0.0017601080684559566
+        },
+        {
+          "baseline": 0.9999783699902293,
+          "group": "procedural-source-0077",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0077:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.010449142678766246,
+          "group": "procedural-source-0088",
+          "label": 0,
+          "raw": 2.4238130343450993e-09,
+          "sample": "procedural-source-0088:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9994303840598149,
+          "group": "procedural-source-0088",
+          "label": 1,
+          "raw": 0.9999999999999742,
+          "sample": "procedural-source-0088:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.001157235182461033,
+          "group": "procedural-source-0091",
+          "label": 0,
+          "raw": 3.2616285008481114e-12,
+          "sample": "procedural-source-0091:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9998210899236218,
+          "group": "procedural-source-0091",
+          "label": 1,
+          "raw": 0.9999999999999991,
+          "sample": "procedural-source-0091:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0030640462059331832,
+          "group": "procedural-source-0099",
+          "label": 0,
+          "raw": 2.1573477024449573e-10,
+          "sample": "procedural-source-0099:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.8405281778575133,
+          "group": "procedural-source-0099",
+          "label": 1,
+          "raw": 0.9998965159663145,
+          "sample": "procedural-source-0099:behavior:1",
+          "score": 0.9719560642354708
+        },
+        {
+          "baseline": 0.00819425122519659,
+          "group": "procedural-source-0100",
+          "label": 0,
+          "raw": 2.263161950806283e-09,
+          "sample": "procedural-source-0100:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9997867782348533,
+          "group": "procedural-source-0100",
+          "label": 1,
+          "raw": 0.9999999999999951,
+          "sample": "procedural-source-0100:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.003610451067322297,
+          "group": "procedural-source-0103",
+          "label": 0,
+          "raw": 1.9785951925910873e-10,
+          "sample": "procedural-source-0103:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9999398425117371,
+          "group": "procedural-source-0103",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0103:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0028882663722918506,
+          "group": "procedural-source-0120",
+          "label": 0,
+          "raw": 4.9019335456841454e-11,
+          "sample": "procedural-source-0120:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9999678672361357,
+          "group": "procedural-source-0120",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0120:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0023365935969578344,
+          "group": "procedural-source-0121",
+          "label": 0,
+          "raw": 3.134766822414059e-11,
+          "sample": "procedural-source-0121:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9996606211936451,
+          "group": "procedural-source-0121",
+          "label": 1,
+          "raw": 0.9999999999998321,
+          "sample": "procedural-source-0121:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.03526603781012004,
+          "group": "procedural-source-0133",
+          "label": 0,
+          "raw": 1.4567904194465453e-07,
+          "sample": "procedural-source-0133:behavior:0",
+          "score": 0.0008685724556131395
+        },
+        {
+          "baseline": 0.9887690015059533,
+          "group": "procedural-source-0133",
+          "label": 1,
+          "raw": 0.9999999986120223,
+          "sample": "procedural-source-0133:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.002883672752235891,
+          "group": "procedural-source-0142",
+          "label": 0,
+          "raw": 5.68725930093141e-11,
+          "sample": "procedural-source-0142:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9998649432705304,
+          "group": "procedural-source-0142",
+          "label": 1,
+          "raw": 0.9999999999999933,
+          "sample": "procedural-source-0142:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.0020959771611186793,
+          "group": "procedural-source-0143",
+          "label": 0,
+          "raw": 2.23089906164817e-11,
+          "sample": "procedural-source-0143:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.8880827057348993,
+          "group": "procedural-source-0143",
+          "label": 1,
+          "raw": 0.9999965894713106,
+          "sample": "procedural-source-0143:behavior:1",
+          "score": 0.9932828972264826
+        },
+        {
+          "baseline": 0.07667539181197934,
+          "group": "procedural-source-0148",
+          "label": 0,
+          "raw": 7.055376204313091e-07,
+          "sample": "procedural-source-0148:behavior:0",
+          "score": 0.0016971191634185573
+        },
+        {
+          "baseline": 0.9998064610925982,
+          "group": "procedural-source-0148",
+          "label": 1,
+          "raw": 0.9999999999999891,
+          "sample": "procedural-source-0148:behavior:1",
+          "score": 0.9994336517813429
+        },
+        {
+          "baseline": 0.005688054723375201,
+          "group": "procedural-source-0151",
+          "label": 0,
+          "raw": 4.394045541357372e-10,
+          "sample": "procedural-source-0151:behavior:0",
+          "score": 0.00027827063664453137
+        },
+        {
+          "baseline": 0.9834302716748088,
+          "group": "procedural-source-0151",
+          "label": 1,
+          "raw": 0.9999999886360608,
+          "sample": "procedural-source-0151:behavior:1",
+          "score": 0.9994020335626762
+        }
+      ],
+      "threshold": 0.9965361380726954
+    },
+    "image": {
+      "logistic_baseline": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 0.0035755875850612216,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "n": 62,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "model_sha256": "7a8754b5669f04cc2259de5ca8ca0b6c28a3b57cc3234f7dc4657a8d0ba7470a",
+      "split_counts": {
+        "calibration": {
+          "group_ids": [
+            "procedural-source-0004",
+            "procedural-source-0011",
+            "procedural-source-0027",
+            "procedural-source-0030",
+            "procedural-source-0042",
+            "procedural-source-0056",
+            "procedural-source-0064",
+            "procedural-source-0072",
+            "procedural-source-0084",
+            "procedural-source-0098",
+            "procedural-source-0104",
+            "procedural-source-0111",
+            "procedural-source-0128",
+            "procedural-source-0138",
+            "procedural-source-0146"
+          ],
+          "groups": 15,
+          "samples": 120
+        },
+        "test": {
+          "group_ids": [
+            "procedural-source-0002",
+            "procedural-source-0008",
+            "procedural-source-0010",
+            "procedural-source-0017",
+            "procedural-source-0021",
+            "procedural-source-0022",
+            "procedural-source-0024",
+            "procedural-source-0025",
+            "procedural-source-0032",
+            "procedural-source-0047",
+            "procedural-source-0048",
+            "procedural-source-0051",
+            "procedural-source-0057",
+            "procedural-source-0059",
+            "procedural-source-0062",
+            "procedural-source-0067",
+            "procedural-source-0070",
+            "procedural-source-0074",
+            "procedural-source-0077",
+            "procedural-source-0088",
+            "procedural-source-0091",
+            "procedural-source-0099",
+            "procedural-source-0100",
+            "procedural-source-0103",
+            "procedural-source-0120",
+            "procedural-source-0121",
+            "procedural-source-0133",
+            "procedural-source-0142",
+            "procedural-source-0143",
+            "procedural-source-0148",
+            "procedural-source-0151"
+          ],
+          "groups": 31,
+          "samples": 62
+        },
+        "threshold": {
+          "group_ids": [
+            "procedural-source-0007",
+            "procedural-source-0009",
+            "procedural-source-0013",
+            "procedural-source-0023",
+            "procedural-source-0041",
+            "procedural-source-0046",
+            "procedural-source-0065",
+            "procedural-source-0068",
+            "procedural-source-0106",
+            "procedural-source-0123",
+            "procedural-source-0126",
+            "procedural-source-0127",
+            "procedural-source-0136",
+            "procedural-source-0150",
+            "procedural-source-0152"
+          ],
+          "groups": 15,
+          "samples": 120
+        },
+        "train": {
+          "group_ids": [
+            "procedural-source-0000",
+            "procedural-source-0001",
+            "procedural-source-0003",
+            "procedural-source-0005",
+            "procedural-source-0006",
+            "procedural-source-0012",
+            "procedural-source-0014",
+            "procedural-source-0015",
+            "procedural-source-0016",
+            "procedural-source-0018",
+            "procedural-source-0019",
+            "procedural-source-0020",
+            "procedural-source-0026",
+            "procedural-source-0028",
+            "procedural-source-0029",
+            "procedural-source-0031",
+            "procedural-source-0033",
+            "procedural-source-0034",
+            "procedural-source-0035",
+            "procedural-source-0036",
+            "procedural-source-0037",
+            "procedural-source-0038",
+            "procedural-source-0039",
+            "procedural-source-0040",
+            "procedural-source-0043",
+            "procedural-source-0044",
+            "procedural-source-0045",
+            "procedural-source-0049",
+            "procedural-source-0050",
+            "procedural-source-0052",
+            "procedural-source-0053",
+            "procedural-source-0054",
+            "procedural-source-0055",
+            "procedural-source-0058",
+            "procedural-source-0060",
+            "procedural-source-0061",
+            "procedural-source-0063",
+            "procedural-source-0066",
+            "procedural-source-0069",
+            "procedural-source-0071",
+            "procedural-source-0073",
+            "procedural-source-0075",
+            "procedural-source-0076",
+            "procedural-source-0078",
+            "procedural-source-0079",
+            "procedural-source-0080",
+            "procedural-source-0081",
+            "procedural-source-0082",
+            "procedural-source-0083",
+            "procedural-source-0085",
+            "procedural-source-0086",
+            "procedural-source-0087",
+            "procedural-source-0089",
+            "procedural-source-0090",
+            "procedural-source-0092",
+            "procedural-source-0093",
+            "procedural-source-0094",
+            "procedural-source-0095",
+            "procedural-source-0096",
+            "procedural-source-0097",
+            "procedural-source-0101",
+            "procedural-source-0102",
+            "procedural-source-0105",
+            "procedural-source-0107",
+            "procedural-source-0108",
+            "procedural-source-0109",
+            "procedural-source-0110",
+            "procedural-source-0112",
+            "procedural-source-0113",
+            "procedural-source-0114",
+            "procedural-source-0115",
+            "procedural-source-0116",
+            "procedural-source-0117",
+            "procedural-source-0118",
+            "procedural-source-0119",
+            "procedural-source-0122",
+            "procedural-source-0124",
+            "procedural-source-0125",
+            "procedural-source-0129",
+            "procedural-source-0130",
+            "procedural-source-0131",
+            "procedural-source-0132",
+            "procedural-source-0134",
+            "procedural-source-0135",
+            "procedural-source-0137",
+            "procedural-source-0139",
+            "procedural-source-0140",
+            "procedural-source-0141",
+            "procedural-source-0144",
+            "procedural-source-0145",
+            "procedural-source-0147",
+            "procedural-source-0149",
+            "procedural-source-0153",
+            "procedural-source-0154",
+            "procedural-source-0155",
+            "procedural-source-0156",
+            "procedural-source-0157",
+            "procedural-source-0158",
+            "procedural-source-0159"
+          ],
+          "groups": 99,
+          "samples": 792
+        }
+      },
+      "test": {
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 8.223083182956224e-05,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "group_bootstrap_auc_95_ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "n": 62,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "test_predictions": [
+        {
+          "baseline": 0.002389727108044172,
+          "group": "procedural-source-0002",
+          "label": 0,
+          "raw": 1.8212337445344354e-09,
+          "sample": "procedural-source-0002:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9983566913145931,
+          "group": "procedural-source-0002",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0002:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.005087253657578047,
+          "group": "procedural-source-0008",
+          "label": 0,
+          "raw": 8.40772559691391e-09,
+          "sample": "procedural-source-0008:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999972932434407,
+          "group": "procedural-source-0008",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0008:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.008896086981115804,
+          "group": "procedural-source-0010",
+          "label": 0,
+          "raw": 2.4385626098662322e-08,
+          "sample": "procedural-source-0010:image:0",
+          "score": 0.00023196573062295628
+        },
+        {
+          "baseline": 0.999997525070889,
+          "group": "procedural-source-0010",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0010:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.1074287157698909,
+          "group": "procedural-source-0017",
+          "label": 0,
+          "raw": 1.539653700473618e-05,
+          "sample": "procedural-source-0017:image:0",
+          "score": 0.01933519371839801
+        },
+        {
+          "baseline": 0.9999999853190948,
+          "group": "procedural-source-0017",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0017:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0016297125389882245,
+          "group": "procedural-source-0021",
+          "label": 0,
+          "raw": 8.959497209870562e-10,
+          "sample": "procedural-source-0021:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999994255586897,
+          "group": "procedural-source-0021",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0021:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0028020970372663635,
+          "group": "procedural-source-0022",
+          "label": 0,
+          "raw": 1.864539607187994e-09,
+          "sample": "procedural-source-0022:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.8772105358409877,
+          "group": "procedural-source-0022",
+          "label": 1,
+          "raw": 0.9999998964993098,
+          "sample": "procedural-source-0022:image:1",
+          "score": 0.9999996224015886
+        },
+        {
+          "baseline": 0.006422137852493271,
+          "group": "procedural-source-0024",
+          "label": 0,
+          "raw": 1.505894936458659e-08,
+          "sample": "procedural-source-0024:image:0",
+          "score": 0.00016642749273928145
+        },
+        {
+          "baseline": 0.9999985987303144,
+          "group": "procedural-source-0024",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0024:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.05359375567003911,
+          "group": "procedural-source-0025",
+          "label": 0,
+          "raw": 4.217907979418028e-06,
+          "sample": "procedural-source-0025:image:0",
+          "score": 0.00801506894390617
+        },
+        {
+          "baseline": 0.9829307984049145,
+          "group": "procedural-source-0025",
+          "label": 1,
+          "raw": 0.9999999999977274,
+          "sample": "procedural-source-0025:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.017230096968773825,
+          "group": "procedural-source-0032",
+          "label": 0,
+          "raw": 9.884394666536308e-08,
+          "sample": "procedural-source-0032:image:0",
+          "score": 0.0006081685160854096
+        },
+        {
+          "baseline": 0.9999984005385923,
+          "group": "procedural-source-0032",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0032:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.003314514956217384,
+          "group": "procedural-source-0047",
+          "label": 0,
+          "raw": 2.5340542429758875e-09,
+          "sample": "procedural-source-0047:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9986203976465443,
+          "group": "procedural-source-0047",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0047:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0014893523272122263,
+          "group": "procedural-source-0048",
+          "label": 0,
+          "raw": 6.639518031230504e-10,
+          "sample": "procedural-source-0048:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9998910072144256,
+          "group": "procedural-source-0048",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0048:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.002350271703621803,
+          "group": "procedural-source-0051",
+          "label": 0,
+          "raw": 1.46500592998053e-09,
+          "sample": "procedural-source-0051:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.6086667266914476,
+          "group": "procedural-source-0051",
+          "label": 1,
+          "raw": 0.9991476905917757,
+          "sample": "procedural-source-0051:image:1",
+          "score": 0.9998116573077336
+        },
+        {
+          "baseline": 0.014119057423612132,
+          "group": "procedural-source-0057",
+          "label": 0,
+          "raw": 6.279801709668552e-08,
+          "sample": "procedural-source-0057:image:0",
+          "score": 0.00044500616849892327
+        },
+        {
+          "baseline": 0.9997092430166843,
+          "group": "procedural-source-0057",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0057:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.004658026578893439,
+          "group": "procedural-source-0059",
+          "label": 0,
+          "raw": 8.330930713752766e-09,
+          "sample": "procedural-source-0059:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9784504869490941,
+          "group": "procedural-source-0059",
+          "label": 1,
+          "raw": 0.9999999999912819,
+          "sample": "procedural-source-0059:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.01820469512461864,
+          "group": "procedural-source-0062",
+          "label": 0,
+          "raw": 1.0516345464131611e-07,
+          "sample": "procedural-source-0062:image:0",
+          "score": 0.0006346813292820904
+        },
+        {
+          "baseline": 0.9999998852246493,
+          "group": "procedural-source-0062",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0062:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.005404009789017881,
+          "group": "procedural-source-0067",
+          "label": 0,
+          "raw": 1.076064574655809e-08,
+          "sample": "procedural-source-0067:image:0",
+          "score": 0.0001320326462601429
+        },
+        {
+          "baseline": 0.9999919929917711,
+          "group": "procedural-source-0067",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0067:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.1228893553893989,
+          "group": "procedural-source-0070",
+          "label": 0,
+          "raw": 3.906623520243388e-05,
+          "sample": "procedural-source-0070:image:0",
+          "score": 0.036096962280471295
+        },
+        {
+          "baseline": 0.9999036328677133,
+          "group": "procedural-source-0070",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0070:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0017551255845180372,
+          "group": "procedural-source-0074",
+          "label": 0,
+          "raw": 7.585136610691695e-10,
+          "sample": "procedural-source-0074:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9984390464832434,
+          "group": "procedural-source-0074",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0074:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.002771306672032263,
+          "group": "procedural-source-0077",
+          "label": 0,
+          "raw": 2.656827012979597e-09,
+          "sample": "procedural-source-0077:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999954440800374,
+          "group": "procedural-source-0077",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0077:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.011026668380228881,
+          "group": "procedural-source-0088",
+          "label": 0,
+          "raw": 5.381377093573738e-08,
+          "sample": "procedural-source-0088:image:0",
+          "score": 0.00040011861850192186
+        },
+        {
+          "baseline": 0.9964129753230658,
+          "group": "procedural-source-0088",
+          "label": 1,
+          "raw": 0.9999999999999991,
+          "sample": "procedural-source-0088:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.01478493436132209,
+          "group": "procedural-source-0091",
+          "label": 0,
+          "raw": 7.966874607040632e-08,
+          "sample": "procedural-source-0091:image:0",
+          "score": 0.0005242405059425663
+        },
+        {
+          "baseline": 0.9981693964434453,
+          "group": "procedural-source-0091",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0091:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.005352426138040213,
+          "group": "procedural-source-0099",
+          "label": 0,
+          "raw": 9.569354320505925e-09,
+          "sample": "procedural-source-0099:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9981617997951107,
+          "group": "procedural-source-0099",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0099:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0022218648386870955,
+          "group": "procedural-source-0100",
+          "label": 0,
+          "raw": 1.277574343882661e-09,
+          "sample": "procedural-source-0100:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999909863905945,
+          "group": "procedural-source-0100",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0100:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.023674590364632382,
+          "group": "procedural-source-0103",
+          "label": 0,
+          "raw": 2.039857600681104e-07,
+          "sample": "procedural-source-0103:image:0",
+          "score": 0.001001464195784824
+        },
+        {
+          "baseline": 0.9875776277031295,
+          "group": "procedural-source-0103",
+          "label": 1,
+          "raw": 0.9999999999997404,
+          "sample": "procedural-source-0103:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0006108591108159106,
+          "group": "procedural-source-0120",
+          "label": 0,
+          "raw": 6.488268838723503e-11,
+          "sample": "procedural-source-0120:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999342862565078,
+          "group": "procedural-source-0120",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0120:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.01536322202563568,
+          "group": "procedural-source-0121",
+          "label": 0,
+          "raw": 3.5616811432386806e-07,
+          "sample": "procedural-source-0121:image:0",
+          "score": 0.0014696003659143665
+        },
+        {
+          "baseline": 0.9985715325017068,
+          "group": "procedural-source-0121",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0121:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0012678699255143405,
+          "group": "procedural-source-0133",
+          "label": 0,
+          "raw": 3.699357445537258e-10,
+          "sample": "procedural-source-0133:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999859394767677,
+          "group": "procedural-source-0133",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0133:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.03267279890085229,
+          "group": "procedural-source-0142",
+          "label": 0,
+          "raw": 1.6255396045178798e-06,
+          "sample": "procedural-source-0142:image:0",
+          "score": 0.0041714424589573305
+        },
+        {
+          "baseline": 0.9999998772855008,
+          "group": "procedural-source-0142",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0142:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.14027703706789213,
+          "group": "procedural-source-0143",
+          "label": 0,
+          "raw": 7.985488458583785e-05,
+          "sample": "procedural-source-0143:image:0",
+          "score": 0.0577483685701237
+        },
+        {
+          "baseline": 0.9998184337307073,
+          "group": "procedural-source-0143",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0143:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.0009420519202844896,
+          "group": "procedural-source-0148",
+          "label": 0,
+          "raw": 2.3005632741417108e-10,
+          "sample": "procedural-source-0148:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.999992463657961,
+          "group": "procedural-source-0148",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0148:image:1",
+          "score": 0.9999999245306207
+        },
+        {
+          "baseline": 0.004974173908890957,
+          "group": "procedural-source-0151",
+          "label": 0,
+          "raw": 8.420279227687429e-09,
+          "sample": "procedural-source-0151:image:0",
+          "score": 0.0001255303332465834
+        },
+        {
+          "baseline": 0.9999929913622159,
+          "group": "procedural-source-0151",
+          "label": 1,
+          "raw": 1.0,
+          "sample": "procedural-source-0151:image:1",
+          "score": 0.9999999245306207
+        }
+      ],
+      "threshold": 0.9987245052189494
+    },
+    "video": {
+      "logistic_baseline": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 0.00010558875548189157,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 0.9491525423728814,
+        "false_positive_rate": 0.0,
+        "n": 62,
+        "precision": 1.0,
+        "recall": 0.9032258064516129
+      },
+      "model_sha256": "d1876e58deb3610421fabaffe2d99e020c841dcf1c0a801fbf5b9301527941e6",
+      "split_counts": {
+        "calibration": {
+          "group_ids": [
+            "procedural-source-0004",
+            "procedural-source-0011",
+            "procedural-source-0027",
+            "procedural-source-0030",
+            "procedural-source-0042",
+            "procedural-source-0056",
+            "procedural-source-0064",
+            "procedural-source-0072",
+            "procedural-source-0084",
+            "procedural-source-0098",
+            "procedural-source-0104",
+            "procedural-source-0111",
+            "procedural-source-0128",
+            "procedural-source-0138",
+            "procedural-source-0146"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "test": {
+          "group_ids": [
+            "procedural-source-0002",
+            "procedural-source-0008",
+            "procedural-source-0010",
+            "procedural-source-0017",
+            "procedural-source-0021",
+            "procedural-source-0022",
+            "procedural-source-0024",
+            "procedural-source-0025",
+            "procedural-source-0032",
+            "procedural-source-0047",
+            "procedural-source-0048",
+            "procedural-source-0051",
+            "procedural-source-0057",
+            "procedural-source-0059",
+            "procedural-source-0062",
+            "procedural-source-0067",
+            "procedural-source-0070",
+            "procedural-source-0074",
+            "procedural-source-0077",
+            "procedural-source-0088",
+            "procedural-source-0091",
+            "procedural-source-0099",
+            "procedural-source-0100",
+            "procedural-source-0103",
+            "procedural-source-0120",
+            "procedural-source-0121",
+            "procedural-source-0133",
+            "procedural-source-0142",
+            "procedural-source-0143",
+            "procedural-source-0148",
+            "procedural-source-0151"
+          ],
+          "groups": 31,
+          "samples": 62
+        },
+        "threshold": {
+          "group_ids": [
+            "procedural-source-0007",
+            "procedural-source-0009",
+            "procedural-source-0013",
+            "procedural-source-0023",
+            "procedural-source-0041",
+            "procedural-source-0046",
+            "procedural-source-0065",
+            "procedural-source-0068",
+            "procedural-source-0106",
+            "procedural-source-0123",
+            "procedural-source-0126",
+            "procedural-source-0127",
+            "procedural-source-0136",
+            "procedural-source-0150",
+            "procedural-source-0152"
+          ],
+          "groups": 15,
+          "samples": 30
+        },
+        "train": {
+          "group_ids": [
+            "procedural-source-0000",
+            "procedural-source-0001",
+            "procedural-source-0003",
+            "procedural-source-0005",
+            "procedural-source-0006",
+            "procedural-source-0012",
+            "procedural-source-0014",
+            "procedural-source-0015",
+            "procedural-source-0016",
+            "procedural-source-0018",
+            "procedural-source-0019",
+            "procedural-source-0020",
+            "procedural-source-0026",
+            "procedural-source-0028",
+            "procedural-source-0029",
+            "procedural-source-0031",
+            "procedural-source-0033",
+            "procedural-source-0034",
+            "procedural-source-0035",
+            "procedural-source-0036",
+            "procedural-source-0037",
+            "procedural-source-0038",
+            "procedural-source-0039",
+            "procedural-source-0040",
+            "procedural-source-0043",
+            "procedural-source-0044",
+            "procedural-source-0045",
+            "procedural-source-0049",
+            "procedural-source-0050",
+            "procedural-source-0052",
+            "procedural-source-0053",
+            "procedural-source-0054",
+            "procedural-source-0055",
+            "procedural-source-0058",
+            "procedural-source-0060",
+            "procedural-source-0061",
+            "procedural-source-0063",
+            "procedural-source-0066",
+            "procedural-source-0069",
+            "procedural-source-0071",
+            "procedural-source-0073",
+            "procedural-source-0075",
+            "procedural-source-0076",
+            "procedural-source-0078",
+            "procedural-source-0079",
+            "procedural-source-0080",
+            "procedural-source-0081",
+            "procedural-source-0082",
+            "procedural-source-0083",
+            "procedural-source-0085",
+            "procedural-source-0086",
+            "procedural-source-0087",
+            "procedural-source-0089",
+            "procedural-source-0090",
+            "procedural-source-0092",
+            "procedural-source-0093",
+            "procedural-source-0094",
+            "procedural-source-0095",
+            "procedural-source-0096",
+            "procedural-source-0097",
+            "procedural-source-0101",
+            "procedural-source-0102",
+            "procedural-source-0105",
+            "procedural-source-0107",
+            "procedural-source-0108",
+            "procedural-source-0109",
+            "procedural-source-0110",
+            "procedural-source-0112",
+            "procedural-source-0113",
+            "procedural-source-0114",
+            "procedural-source-0115",
+            "procedural-source-0116",
+            "procedural-source-0117",
+            "procedural-source-0118",
+            "procedural-source-0119",
+            "procedural-source-0122",
+            "procedural-source-0124",
+            "procedural-source-0125",
+            "procedural-source-0129",
+            "procedural-source-0130",
+            "procedural-source-0131",
+            "procedural-source-0132",
+            "procedural-source-0134",
+            "procedural-source-0135",
+            "procedural-source-0137",
+            "procedural-source-0139",
+            "procedural-source-0140",
+            "procedural-source-0141",
+            "procedural-source-0144",
+            "procedural-source-0145",
+            "procedural-source-0147",
+            "procedural-source-0149",
+            "procedural-source-0153",
+            "procedural-source-0154",
+            "procedural-source-0155",
+            "procedural-source-0156",
+            "procedural-source-0157",
+            "procedural-source-0158",
+            "procedural-source-0159"
+          ],
+          "groups": 99,
+          "samples": 198
+        }
+      },
+      "test": {
+        "auroc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 4.581495428837145e-06,
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "eer": 0.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "group_bootstrap_auc_95_ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "n": 62,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "test_predictions": [
+        {
+          "baseline": 0.009862456598895562,
+          "group": "procedural-source-0002",
+          "label": 0,
+          "raw": 9.753634857735556e-05,
+          "sample": "procedural-source-0002:video:0",
+          "score": 0.0025775385509526736
+        },
+        {
+          "baseline": 0.986022441177551,
+          "group": "procedural-source-0002",
+          "label": 1,
+          "raw": 0.9999666225283419,
+          "sample": "procedural-source-0002:video:1",
+          "score": 0.9979503180718106
+        },
+        {
+          "baseline": 0.00641778115668844,
+          "group": "procedural-source-0008",
+          "label": 0,
+          "raw": 7.886386203159404e-05,
+          "sample": "procedural-source-0008:video:0",
+          "score": 0.0022593262165327434
+        },
+        {
+          "baseline": 0.9886419057679805,
+          "group": "procedural-source-0008",
+          "label": 1,
+          "raw": 0.9999837540093018,
+          "sample": "procedural-source-0008:video:1",
+          "score": 0.9986888653463349
+        },
+        {
+          "baseline": 0.008074000568037525,
+          "group": "procedural-source-0010",
+          "label": 0,
+          "raw": 7.154473168617496e-05,
+          "sample": "procedural-source-0010:video:0",
+          "score": 0.0021268839916607912
+        },
+        {
+          "baseline": 0.9938327079286022,
+          "group": "procedural-source-0010",
+          "label": 1,
+          "raw": 0.9999795730470642,
+          "sample": "procedural-source-0010:video:1",
+          "score": 0.9984886093350718
+        },
+        {
+          "baseline": 0.0015883515322573302,
+          "group": "procedural-source-0017",
+          "label": 0,
+          "raw": 2.6794539863494432e-05,
+          "sample": "procedural-source-0017:video:0",
+          "score": 0.0011562544241564012
+        },
+        {
+          "baseline": 0.9981465255138756,
+          "group": "procedural-source-0017",
+          "label": 1,
+          "raw": 0.9999704112875191,
+          "sample": "procedural-source-0017:video:1",
+          "score": 0.9980979285106295
+        },
+        {
+          "baseline": 0.01333779076221109,
+          "group": "procedural-source-0021",
+          "label": 0,
+          "raw": 6.0298010945886624e-05,
+          "sample": "procedural-source-0021:video:0",
+          "score": 0.0019128030259829196
+        },
+        {
+          "baseline": 0.9854697614450496,
+          "group": "procedural-source-0021",
+          "label": 1,
+          "raw": 0.9999613409028103,
+          "sample": "procedural-source-0021:video:1",
+          "score": 0.9977547995531997
+        },
+        {
+          "baseline": 0.012669888632689717,
+          "group": "procedural-source-0022",
+          "label": 0,
+          "raw": 5.747690166512062e-05,
+          "sample": "procedural-source-0022:video:0",
+          "score": 0.0018567786098232825
+        },
+        {
+          "baseline": 0.989060268559587,
+          "group": "procedural-source-0022",
+          "label": 1,
+          "raw": 0.9999720404005643,
+          "sample": "procedural-source-0022:video:1",
+          "score": 0.9981635950812925
+        },
+        {
+          "baseline": 0.006930817394522276,
+          "group": "procedural-source-0024",
+          "label": 0,
+          "raw": 7.125067472185258e-05,
+          "sample": "procedural-source-0024:video:0",
+          "score": 0.00212145768639416
+        },
+        {
+          "baseline": 0.9920193189220275,
+          "group": "procedural-source-0024",
+          "label": 1,
+          "raw": 0.9999444619080549,
+          "sample": "procedural-source-0024:video:1",
+          "score": 0.9971893678850987
+        },
+        {
+          "baseline": 0.0034357852859276425,
+          "group": "procedural-source-0025",
+          "label": 0,
+          "raw": 4.776879897640757e-05,
+          "sample": "procedural-source-0025:video:0",
+          "score": 0.001655411848720878
+        },
+        {
+          "baseline": 0.9944738998302409,
+          "group": "procedural-source-0025",
+          "label": 1,
+          "raw": 0.9999399136492806,
+          "sample": "procedural-source-0025:video:1",
+          "score": 0.9970488530452234
+        },
+        {
+          "baseline": 0.007300956179118292,
+          "group": "procedural-source-0032",
+          "label": 0,
+          "raw": 6.799843713908756e-05,
+          "sample": "procedural-source-0032:video:0",
+          "score": 0.0020608627193984034
+        },
+        {
+          "baseline": 0.995701041469495,
+          "group": "procedural-source-0032",
+          "label": 1,
+          "raw": 0.9999751911707951,
+          "sample": "procedural-source-0032:video:1",
+          "score": 0.9982948909629941
+        },
+        {
+          "baseline": 0.011851116081028,
+          "group": "procedural-source-0047",
+          "label": 0,
+          "raw": 6.161384044513824e-05,
+          "sample": "procedural-source-0047:video:0",
+          "score": 0.0019385918258673855
+        },
+        {
+          "baseline": 0.9839495746720002,
+          "group": "procedural-source-0047",
+          "label": 1,
+          "raw": 0.999948984075788,
+          "sample": "procedural-source-0047:video:1",
+          "score": 0.9973335071296512
+        },
+        {
+          "baseline": 0.011733556195250421,
+          "group": "procedural-source-0048",
+          "label": 0,
+          "raw": 6.727304490102762e-05,
+          "sample": "procedural-source-0048:video:0",
+          "score": 0.002047197955440945
+        },
+        {
+          "baseline": 0.9850828713480366,
+          "group": "procedural-source-0048",
+          "label": 1,
+          "raw": 0.9999582929035493,
+          "sample": "procedural-source-0048:video:1",
+          "score": 0.9976466134055485
+        },
+        {
+          "baseline": 0.009457649295117535,
+          "group": "procedural-source-0051",
+          "label": 0,
+          "raw": 9.898790369444242e-05,
+          "sample": "procedural-source-0051:video:0",
+          "score": 0.002601253765709131
+        },
+        {
+          "baseline": 0.9808009339049801,
+          "group": "procedural-source-0051",
+          "label": 1,
+          "raw": 0.9999667885025857,
+          "sample": "procedural-source-0051:video:1",
+          "score": 0.9979566461075864
+        },
+        {
+          "baseline": 0.008206806138734375,
+          "group": "procedural-source-0057",
+          "label": 0,
+          "raw": 7.583999499034835e-05,
+          "sample": "procedural-source-0057:video:0",
+          "score": 0.002205201717534921
+        },
+        {
+          "baseline": 0.9952644677239526,
+          "group": "procedural-source-0057",
+          "label": 1,
+          "raw": 0.9999796581293057,
+          "sample": "procedural-source-0057:video:1",
+          "score": 0.9984925192582446
+        },
+        {
+          "baseline": 0.009937254528961305,
+          "group": "procedural-source-0059",
+          "label": 0,
+          "raw": 7.477592230562562e-05,
+          "sample": "procedural-source-0059:video:0",
+          "score": 0.002185960958841938
+        },
+        {
+          "baseline": 0.9902214784594042,
+          "group": "procedural-source-0059",
+          "label": 1,
+          "raw": 0.9999664608427403,
+          "sample": "procedural-source-0059:video:1",
+          "score": 0.9979441650645451
+        },
+        {
+          "baseline": 0.006206306345296931,
+          "group": "procedural-source-0062",
+          "label": 0,
+          "raw": 7.075143765620873e-05,
+          "sample": "procedural-source-0062:video:0",
+          "score": 0.002112225561476779
+        },
+        {
+          "baseline": 0.9943210786072351,
+          "group": "procedural-source-0062",
+          "label": 1,
+          "raw": 0.9999541098462864,
+          "sample": "procedural-source-0062:video:1",
+          "score": 0.9975029275652344
+        },
+        {
+          "baseline": 0.007988851461963875,
+          "group": "procedural-source-0067",
+          "label": 0,
+          "raw": 7.519849220473736e-05,
+          "sample": "procedural-source-0067:video:0",
+          "score": 0.00219361435622336
+        },
+        {
+          "baseline": 0.9810978343426678,
+          "group": "procedural-source-0067",
+          "label": 1,
+          "raw": 0.9999696476478017,
+          "sample": "procedural-source-0067:video:1",
+          "score": 0.9980676230656172
+        },
+        {
+          "baseline": 0.0017700688344030188,
+          "group": "procedural-source-0070",
+          "label": 0,
+          "raw": 2.8278773897865587e-05,
+          "sample": "procedural-source-0070:video:0",
+          "score": 0.0011956093078260054
+        },
+        {
+          "baseline": 0.9980400490299182,
+          "group": "procedural-source-0070",
+          "label": 1,
+          "raw": 0.9999688451076105,
+          "sample": "procedural-source-0070:video:1",
+          "score": 0.9980360851273888
+        },
+        {
+          "baseline": 0.011688673373845881,
+          "group": "procedural-source-0074",
+          "label": 0,
+          "raw": 7.376634030131852e-05,
+          "sample": "procedural-source-0074:video:0",
+          "score": 0.00216760881868336
+        },
+        {
+          "baseline": 0.9884938514152873,
+          "group": "procedural-source-0074",
+          "label": 1,
+          "raw": 0.9999689039844453,
+          "sample": "procedural-source-0074:video:1",
+          "score": 0.9980383882480698
+        },
+        {
+          "baseline": 0.01087607483099927,
+          "group": "procedural-source-0077",
+          "label": 0,
+          "raw": 7.261766857679271e-05,
+          "sample": "procedural-source-0077:video:0",
+          "score": 0.0021466115056600816
+        },
+        {
+          "baseline": 0.9856346512035953,
+          "group": "procedural-source-0077",
+          "label": 1,
+          "raw": 0.9999477529972302,
+          "sample": "procedural-source-0077:video:1",
+          "score": 0.9972938007924246
+        },
+        {
+          "baseline": 0.007712574600236053,
+          "group": "procedural-source-0088",
+          "label": 0,
+          "raw": 8.006607940514469e-05,
+          "sample": "procedural-source-0088:video:0",
+          "score": 0.0022806243094009365
+        },
+        {
+          "baseline": 0.9917930418610599,
+          "group": "procedural-source-0088",
+          "label": 1,
+          "raw": 0.9999532472457763,
+          "sample": "procedural-source-0088:video:1",
+          "score": 0.9974739295383492
+        },
+        {
+          "baseline": 0.00697083997682594,
+          "group": "procedural-source-0091",
+          "label": 0,
+          "raw": 6.845149304013846e-05,
+          "sample": "procedural-source-0091:video:0",
+          "score": 0.0020693691112000246
+        },
+        {
+          "baseline": 0.9959533068105847,
+          "group": "procedural-source-0091",
+          "label": 1,
+          "raw": 0.9999654285403566,
+          "sample": "procedural-source-0091:video:1",
+          "score": 0.9979051434475259
+        },
+        {
+          "baseline": 0.010930561689751032,
+          "group": "procedural-source-0099",
+          "label": 0,
+          "raw": 6.57035266204615e-05,
+          "sample": "procedural-source-0099:video:0",
+          "score": 0.0020174381318186605
+        },
+        {
+          "baseline": 0.9915196237636908,
+          "group": "procedural-source-0099",
+          "label": 1,
+          "raw": 0.9999626134372009,
+          "sample": "procedural-source-0099:video:1",
+          "score": 0.9978009240010378
+        },
+        {
+          "baseline": 0.011629854005518433,
+          "group": "procedural-source-0100",
+          "label": 0,
+          "raw": 7.407203060183046e-05,
+          "sample": "procedural-source-0100:video:0",
+          "score": 0.0021731756908671034
+        },
+        {
+          "baseline": 0.985977497106591,
+          "group": "procedural-source-0100",
+          "label": 1,
+          "raw": 0.9999525178920087,
+          "sample": "procedural-source-0100:video:1",
+          "score": 0.9974495697898166
+        },
+        {
+          "baseline": 0.0076918975311628494,
+          "group": "procedural-source-0103",
+          "label": 0,
+          "raw": 8.224699359697161e-05,
+          "sample": "procedural-source-0103:video:0",
+          "score": 0.002318952118726962
+        },
+        {
+          "baseline": 0.9952818737364599,
+          "group": "procedural-source-0103",
+          "label": 1,
+          "raw": 0.9999765866318706,
+          "sample": "procedural-source-0103:video:1",
+          "score": 0.9983550553118029
+        },
+        {
+          "baseline": 0.013271985382439625,
+          "group": "procedural-source-0120",
+          "label": 0,
+          "raw": 7.384979381520755e-05,
+          "sample": "procedural-source-0120:video:0",
+          "score": 0.002169129446828241
+        },
+        {
+          "baseline": 0.9845089256630047,
+          "group": "procedural-source-0120",
+          "label": 1,
+          "raw": 0.9999674976441492,
+          "sample": "procedural-source-0120:video:1",
+          "score": 0.9979838201386401
+        },
+        {
+          "baseline": 0.004279734292381199,
+          "group": "procedural-source-0121",
+          "label": 0,
+          "raw": 6.22992655210356e-05,
+          "sample": "procedural-source-0121:video:0",
+          "score": 0.0019519422673365482
+        },
+        {
+          "baseline": 0.9922322275432744,
+          "group": "procedural-source-0121",
+          "label": 1,
+          "raw": 0.9999195753695036,
+          "sample": "procedural-source-0121:video:1",
+          "score": 0.9964646268115405
+        },
+        {
+          "baseline": 0.011280097169424842,
+          "group": "procedural-source-0133",
+          "label": 0,
+          "raw": 7.140210123477399e-05,
+          "sample": "procedural-source-0133:video:0",
+          "score": 0.0021242530603361566
+        },
+        {
+          "baseline": 0.9805214684716932,
+          "group": "procedural-source-0133",
+          "label": 1,
+          "raw": 0.9999570357100966,
+          "sample": "procedural-source-0133:video:1",
+          "score": 0.9976028742062922
+        },
+        {
+          "baseline": 0.005022182592364898,
+          "group": "procedural-source-0142",
+          "label": 0,
+          "raw": 7.40614589699127e-05,
+          "sample": "procedural-source-0142:video:0",
+          "score": 0.0021729833190542304
+        },
+        {
+          "baseline": 0.9942230575355075,
+          "group": "procedural-source-0142",
+          "label": 1,
+          "raw": 0.9999546612956328,
+          "sample": "procedural-source-0142:video:1",
+          "score": 0.9975215746478924
+        },
+        {
+          "baseline": 0.001998658025802916,
+          "group": "procedural-source-0143",
+          "label": 0,
+          "raw": 3.654171292620232e-05,
+          "sample": "procedural-source-0143:video:0",
+          "score": 0.0014018299916929847
+        },
+        {
+          "baseline": 0.9972475729265882,
+          "group": "procedural-source-0143",
+          "label": 1,
+          "raw": 0.9999558929100741,
+          "sample": "procedural-source-0143:video:1",
+          "score": 0.9975635366281289
+        },
+        {
+          "baseline": 0.014896096171457327,
+          "group": "procedural-source-0148",
+          "label": 0,
+          "raw": 5.273897058116901e-05,
+          "sample": "procedural-source-0148:video:0",
+          "score": 0.00176027104986802
+        },
+        {
+          "baseline": 0.986133868308614,
+          "group": "procedural-source-0148",
+          "label": 1,
+          "raw": 0.9999773345552566,
+          "sample": "procedural-source-0148:video:1",
+          "score": 0.998387862562958
+        },
+        {
+          "baseline": 0.011046934434309989,
+          "group": "procedural-source-0151",
+          "label": 0,
+          "raw": 6.168527158385097e-05,
+          "sample": "procedural-source-0151:video:0",
+          "score": 0.0019399857641137362
+        },
+        {
+          "baseline": 0.990938194345479,
+          "group": "procedural-source-0151",
+          "label": 1,
+          "raw": 0.999972018534387,
+          "sample": "procedural-source-0151:video:1",
+          "score": 0.9981627042011821
+        }
+      ],
+      "threshold": 0.996414265454497
+    }
+  },
+  "seed": 42,
+  "train_source_sha256": "a242a4156bb9cf060023cb595b5a900a948c2301d86c4908684cf63d3faf7c4d",
+  "version": 2
+}

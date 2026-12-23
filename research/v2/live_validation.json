@@ -1,0 +1,34 @@
+{
+  "profile": "local JWT production-path test; SQLite; separate API, worker, private decoder processes",
+  "fixture_jobs": 3,
+  "job_statuses": [
+    "succeeded",
+    "succeeded",
+    "succeeded"
+  ],
+  "original_byte_matches": [
+    true,
+    true,
+    true
+  ],
+  "job_wait_seconds": 8.10737339699972,
+  "enqueue_ms": [
+    13.713397999708832,
+    14.777633999983664,
+    16.165777999958664
+  ],
+  "concurrent_behavior_requests": 24,
+  "concurrency": 4,
+  "successful_requests": 24,
+  "behavior_requests_per_second": 61.02218366649515,
+  "behavior_latency_ms": {
+    "p50": 63.67059000012887,
+    "p95": 91.67466049991616,
+    "max": 105.86195199994108
+  },
+  "cross_tenant_denied": true,
+  "case_closed": true,
+  "audit_valid": true,
+  "total_seconds": 14.778435431999696,
+  "limitations": "Local smoke/load observation, not SLO, cloud or PostgreSQL benchmark; no real identity provider."
+}

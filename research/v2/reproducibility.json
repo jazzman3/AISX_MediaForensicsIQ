@@ -1,0 +1,7 @@
+{
+  "behavior.json": true,
+  "audio.json": true,
+  "video.json": true,
+  "image.json": true,
+  "benchmark.json": true
+}

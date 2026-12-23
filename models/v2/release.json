@@ -1,0 +1,11 @@
+{
+  "classification": "research_only",
+  "sha256": {
+    "audio": "c9f56fe00997b245ec4d7a8677922375ee91c9df1c796398447423e23257c59c",
+    "behavior": "a40bd0d5623749627d789d1d6210f3fbcc2d58b4e6de1f61cc60fce37738882a",
+    "benchmark": "4690043caf5ee696d07dc4e4bad84a837189a6f76681add70568baad38540fe4",
+    "image": "7a8754b5669f04cc2259de5ca8ca0b6c28a3b57cc3234f7dc4657a8d0ba7470a",
+    "video": "d1876e58deb3610421fabaffe2d99e020c841dcf1c0a801fbf5b9301527941e6"
+  },
+  "version": "2.0.0"
+}

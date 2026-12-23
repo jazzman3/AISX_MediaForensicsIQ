@@ -1,0 +1,1 @@
+AISX MediaForensicsIQ v2: tenant-scoped multimodal forensic research platform with JWT RBAC, encrypted evidence vault, durable worker queue, isolated decoder service, neural model training, reproducible benchmarks, human review and audit checkpoints. Research-only model classifications; external validation pending.

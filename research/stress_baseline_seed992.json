@@ -1,0 +1,66 @@
+{
+  "domain": "novel procedural scenes, JPEG compression, weaker seams and increased noise",
+  "seed": 992,
+  "n_groups_per_quality": 60,
+  "model_sha256": "799361825460402b0846a2114f6bb045f70b6c57549b40ba5174a263a2fbc5da",
+  "metrics": {
+    "95": {
+      "n": 120,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "auroc": 0.9741666666666666,
+      "average_precision": 0.965934065934066,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          60,
+          0
+        ]
+      ]
+    },
+    "65": {
+      "n": 120,
+      "precision": 1.0,
+      "recall": 0.4666666666666667,
+      "f1": 0.6363636363636364,
+      "auroc": 0.9561111111111111,
+      "average_precision": 0.9648181490601456,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          32,
+          28
+        ]
+      ]
+    },
+    "30": {
+      "n": 120,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "auroc": 0.9788888888888889,
+      "average_precision": 0.9810866115693926,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          30,
+          30
+        ]
+      ]
+    }
+  },
+  "limitations": "Stress tests are not real-world image or deepfake detection results. Scores are conditional on the fixture distribution."
+}

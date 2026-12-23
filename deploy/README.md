@@ -1,0 +1,7 @@
+# Production staging prerequisites
+Place only the trusted issuer's PUBLIC JWKS in deploy/jwks.json (not included).
+Use the same user/password/database in MF_DATABASE_URL (percent-encode password) and PostgreSQL variables. Example pattern: postgresql://forensics:URL_ENCODED_PASSWORD@db:5432/forensics.
+Pin model manifest: python -c "import hashlib;print(hashlib.sha256(open('models/v2/release.json','rb').read()).hexdigest())".
+Use a private ingress with TLS, body byte/time limits, rate limits and OIDC access-token issuance; API bound to loopback by design. Decoder network internal; verify network egress deny in target runtime. No external access to port 8001. Compose internal network published-port behavior depends on runtime; verify loopback connectivity and firewall enforcement before exposing any proxy.
+No JWKS auto-discovery or login endpoint. Configure API audience, issuer and provider's tenant_id and role claims. Access tokens must use typ at+jwt/application/at+jwt, RS256 kid, short lifetime <=3600s and correct audience. Some providers require custom token mappers. Rotate pinned JWKS atomically. Keys are operator supplied.
+This stack is provided, not executed here. PostgreSQL integration requires target-environment tests. Database advisory lock serializes mutations for safety (not scale optimized). A dedicated service account and managed database TLS are required in public production.

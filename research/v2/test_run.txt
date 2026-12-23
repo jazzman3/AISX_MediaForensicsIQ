@@ -1,0 +1,41 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_checkpoint_and_case_tamper (test_enterprise.Enterprise.test_checkpoint_and_case_tamper) ... ok
+test_ciphertext_tamper (test_enterprise.Enterprise.test_ciphertext_tamper) ... ok
+test_decoder_http_auth_and_media (test_enterprise.Enterprise.test_decoder_http_auth_and_media) ... ok
+test_encrypt_export_and_purge (test_enterprise.Enterprise.test_encrypt_export_and_purge) ... ok
+test_expired (test_enterprise.Enterprise.test_expired) ... ok
+test_id_token_denied (test_enterprise.Enterprise.test_id_token_denied) ... ok
+test_idempotency (test_enterprise.Enterprise.test_idempotency) ... ok
+test_missing_idempotency (test_enterprise.Enterprise.test_missing_idempotency) ... ok
+test_pending_review_blocked (test_enterprise.Enterprise.test_pending_review_blocked) ... ok
+test_queue_quota (test_enterprise.Enterprise.test_queue_quota) ... ok
+test_retry_and_fence (test_enterprise.Enterprise.test_retry_and_fence) ... ok
+test_self_review (test_enterprise.Enterprise.test_self_review) ... ok
+test_tenant_isolation (test_enterprise.Enterprise.test_tenant_isolation) ... ok
+test_wrong_audience (test_enterprise.Enterprise.test_wrong_audience) ... ok
+test_wrong_issuer (test_enterprise.Enterprise.test_wrong_issuer) ... ok
+test_case_queue_and_audit (test_postgres.Postgres.test_case_queue_and_audit) ... skipped 'Disposable PostgreSQL not configured'
+test_registry_tamper (test_research_v2.ResearchV2.test_registry_tamper) ... ok
+test_serving_parity (test_research_v2.ResearchV2.test_serving_parity) ... ok
+test_source_manifest_rejects_leakage_or_duplicates (test_research_v2.ResearchV2.test_source_manifest_rejects_leakage_or_duplicates) ... ok
+test_threshold_constraint (test_research_v2.ResearchV2.test_threshold_constraint) ... ok
+test_audio (test_system.EndToEnd.test_audio) ... ok
+test_audit_tamper (test_system.EndToEnd.test_audit_tamper) ... ok
+test_auth_and_roles (test_system.EndToEnd.test_auth_and_roles) ... ok
+test_bad_media (test_system.EndToEnd.test_bad_media) ... ok
+test_behavior_review_report (test_system.EndToEnd.test_behavior_review_report) ... ok
+test_benchmark (test_system.EndToEnd.test_benchmark) ... ok
+test_challenge_single_use (test_system.EndToEnd.test_challenge_single_use) ... ok
+test_evidence_tamper (test_system.EndToEnd.test_evidence_tamper) ... ok
+test_identity (test_system.EndToEnd.test_identity) ... ok
+test_image (test_system.EndToEnd.test_image) ... ok
+test_no_review_without_evidence (test_system.EndToEnd.test_no_review_without_evidence) ... ok
+test_ui (test_system.EndToEnd.test_ui) ... ok
+test_validation_and_limit (test_system.EndToEnd.test_validation_and_limit) ... ok
+test_video (test_system.EndToEnd.test_video) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 11.119s
+
+OK (skipped=1)
